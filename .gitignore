@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local clothing records and generated files
+data/
+build/
+dist/
+windows_app/
+work/
+outputs/
+*.spec
