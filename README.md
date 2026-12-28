@@ -1,11 +1,9 @@
 <div align="center">
-<img src="assets/banner.png" width="100%" alt="衣橱档案 Wardrobe Ledger：暖燕麦色纸感背景，右侧是两件衣物的档案卡片，左侧大字写着衣橱档案">
+<img src="docs/project-cover.png" width="100%" alt="衣橱档案 · Wardrobe Ledger">
 
-# 衣橱档案 · Wardrobe Ledger
+**桌面端与浏览器共用一个 SQLite 衣物档案库。**
 
-**面向个人使用的本地衣物管理工具，提供桌面端和浏览器界面。**
-
-按照片、类别和收纳位置查找衣物。每次登记穿着，系统会累加次数并将该件衣物列入待洗清单。标记洗净后，程序记录清洗日期并重置穿着次数。
+按照片、类别或收纳位置查找衣物。登记穿着时，程序累加穿着次数并更新待洗清单。确认洗净后，程序记录清洗日期，重新计算下一轮穿着次数。
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Storage](https://img.shields.io/badge/SQLite-local%20first-3c5c49?style=flat-square&logo=sqlite&logoColor=white)](db.py)
