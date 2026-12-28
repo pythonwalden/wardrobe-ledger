@@ -3,7 +3,9 @@
 
 # 衣橱档案 · Wardrobe Ledger
 
-**一件衣物，一张档案。让衣柜替你记住：穿了几次、放在哪里、该不该洗。**
+**面向个人使用的本地衣物管理工具，提供桌面端和浏览器界面。**
+
+按照片、类别和收纳位置查找衣物。每次登记穿着，系统会累加次数并将该件衣物列入待洗清单。标记洗净后，程序记录清洗日期并重置穿着次数。
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Storage](https://img.shields.io/badge/SQLite-local%20first-3c5c49?style=flat-square&logo=sqlite&logoColor=white)](db.py)
@@ -28,11 +30,9 @@
 
 ## 它解决什么
 
-住宿舍的时候，衣服的位置、上次什么时候洗、已经穿了几次，常常全靠记忆。衣橱档案就是这样一个**本地、单用户的衣物台账**：
+衣物的类别、颜色、位置和穿洗状态存放在本机 SQLite 数据库，照片单独保存在本地目录。查询可以组合多个条件，例如筛出放在同一收纳箱、需要清洗的浅色衣物。
 
-> **打开衣柜之前，先打开这张小档案。**
-
-它把照片、类别、颜色、位置和清洗状态收在一页里。不用注册，不接云，不上传照片；数据都在自己电脑上的一个 SQLite 文件里。它是用 Python 写的个人小工具，不是 SaaS，也不是 AI 识图产品——照片和分类都由你自己记录。
+数据结构和状态转换见 [models.py](models.py)，照片的读写由 [storage.py](storage.py) 处理。
 
 ## 它能做什么
 
